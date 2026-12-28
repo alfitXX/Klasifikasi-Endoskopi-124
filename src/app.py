@@ -32,7 +32,15 @@ CLASS_MAPPING_PATH = (
 )
 
 # Ganti lokasi ini jika dataset berada di luar folder project.
-DATASET_DIR = PROJECT_ROOT
+FULL_DATASET_DIR = PROJECT_ROOT / "dataset" / "kvasir-dataset-v2"
+
+DEMO_DATASET_DIR = PROJECT_ROOT / "assets" / "demo_dataset"
+
+DATASET_DIR = (
+    FULL_DATASET_DIR
+    if FULL_DATASET_DIR.exists()
+    else DEMO_DATASET_DIR
+)
 
 DEVICE = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
