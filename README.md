@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # 🩺 EndoAI
 
@@ -351,7 +351,7 @@ are not included in the repository.
 
 ## 🌐 Live Demo
 
-Public deployment: In preparation.
+[Open EndoAI Live Demo](https://klasifikasi-endoskopi-124-csjipfymgikhzvp3vrpywm.streamlit.app/)
 
 ## 📝 Conclusion
 
