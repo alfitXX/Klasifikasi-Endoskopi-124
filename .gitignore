@@ -1,0 +1,39 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pdm-python
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+*.zip
+*.rar
+
+# Model
+*.pth
+*.pt
+!models/checkpoints/custom_cnn_best.pth
+!models/checkpoints/efficientnet_b0_best.pth
+
+# Generated data
+results/dataset_split.csv
+results/corrupted_images.txt
+
+# Environment
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
